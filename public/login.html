@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archives Login - Simple Pastebin</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 <a href="/">Simple Pastebin</a></h1>
+            <p>Archives access</p>
+        </header>
+
+        <main>
+            <div class="login-section">
+                <div class="login-header">
+                    <h2>🔒 Archive Access</h2>
+                    <p>Please enter the password to access archived pastes.</p>
+                </div>
+
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required 
+                               placeholder="Enter archive password..." autocomplete="current-password">
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            🔓 Access Archives
+                        </button>
+                        <a href="/" class="btn btn-secondary">
+                            ← Back to Pastebin
+                        </a>
+                    </div>
+                </form>
+
+                <div id="error" class="error-message hidden">
+                    <p>Invalid password. Please try again.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Simple Pastebin - Store and share your text snippets easily</p>
+    </footer>
+
+    <script src="/login.js"></script>
+</body>
+</html>

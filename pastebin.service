@@ -1,0 +1,29 @@
+[Unit]
+Description=Simple Pastebin Node.js Application
+After=network.target
+
+[Service]
+Type=simple
+User=chiliwa
+Group=chiliwa
+WorkingDirectory=/home/chiliwa/pastebin
+ExecStart=/usr/bin/node server.js
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Restart=always
+RestartSec=10
+
+# Security settings (relaxed for home directory access)
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+# ProtectHome=yes  # Commented out - this was blocking access to /home/chiliwa
+ReadWritePaths=/home/chiliwa/pastebin
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=pastebin
+
+[Install]
+WantedBy=multi-user.target

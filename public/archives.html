@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archives - Simple Pastebin</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 <a href="/">Simple Pastebin</a></h1>
+            <p>Archived pastes</p>
+        </header>
+
+        <main>
+            <div class="archives-section">
+                <div class="archives-header">
+                    <h2>📁 Archive Files</h2>
+                    <p>All cleared pastes are automatically archived to preserve your data.</p>
+                </div>
+
+                <div id="loading" class="loading">
+                    <p>Loading archives...</p>
+                </div>
+
+                <div id="archivesList" class="archives-list hidden">
+                    <!-- Archives will be loaded here -->
+                </div>
+
+                <div id="noArchives" class="no-archives hidden">
+                    <h3>No Archives Found</h3>
+                    <p>No pastes have been archived yet. Archives are created when you clear all recent pastes.</p>
+                    <a href="/" class="btn btn-primary">Go Back to Pastebin</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Simple Pastebin - Store and share your text snippets easily</p>
+    </footer>
+
+    <script src="/archives.js"></script>
+</body>
+</html>

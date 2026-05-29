@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Paste - Simple Pastebin</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 <a href="/">Simple Pastebin</a></h1>
+            <p>Viewing paste</p>
+        </header>
+
+        <main>
+            <div id="loading" class="loading">
+                <p>Loading paste...</p>
+            </div>
+
+            <div id="pasteContent" class="paste-view hidden">
+                <div class="paste-header">
+                    <h2 id="pasteTitle">Untitled</h2>
+                    <div class="paste-meta">
+                        <span id="pasteDate"></span>
+                        <span id="pasteViews"></span>
+                    </div>
+                </div>
+                
+                <div class="paste-actions">
+                    <button id="copyContent" class="btn btn-copy">Copy Content</button>
+                    <button id="downloadPaste" class="btn btn-secondary">Download</button>
+                    <button id="shareUrl" class="btn btn-secondary">Copy URL</button>
+                </div>
+                
+                <div class="content-container">
+                    <pre id="contentDisplay"></pre>
+                </div>
+            </div>
+
+            <div id="notFound" class="error hidden">
+                <h2>Paste Not Found</h2>
+                <p>The paste you're looking for doesn't exist or has been removed.</p>
+                <a href="/" class="btn btn-primary">Create New Paste</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Simple Pastebin - Store and share your text snippets easily</p>
+    </footer>
+
+    <script src="/view.js"></script>
+</body>
+</html>
